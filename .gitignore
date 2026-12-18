@@ -1,0 +1,61 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+
+# SSH and authentication material
+.ssh/
+*.ppk
+*.pub
+
+# Databases and application data
+*.db
+*.sqlite
+*.sqlite3
+data/
+database/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual machine files
+*.vmdk
+*.vdi
+*.vbox
+*.vmx
+*.nvram
+*.vmsd
+*.vmsn
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
