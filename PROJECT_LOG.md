@@ -1,84 +1,27 @@
 # Cartiva Digital Commerce – Project Activity Log
 
-This document records practical activities performed throughout the Cartiva cybersecurity and GRC assessment project.
+## Project Information
 
-Only activities that have actually been performed will be recorded as completed.
+| Item | Details |
+|---|---|
+| Project | E-Commerce Security Monitoring, Threat Investigation and GRC Assessment Lab |
+| Organisation | Cartiva Digital Commerce (Simulated) |
+| Primary Environment | VMware Workstation Pro 17 |
+| Project Status | In Progress |
+| Documentation Approach | Manual First – Automation Learning |
 
----
+## Activity Log
 
-## ACT-001 – Initial Project Establishment
+| Activity ID | Activity | Description | Status | Evidence |
+|---|---|---|---|---|
+| ACT-001 | Project Establishment | Created the project repository, documentation structure, project plan and scope. | Completed | [View Repository](.) |
+| ACT-002 | Ubuntu Security Baseline | Identified listening network services and ports using `ss -tulpen` on Ubuntu Server. | Completed | [Listening Ports](11-Screenshots-and-Evidence/ACT-002-Ubuntu-Security-Baseline/ACT-002-01-Listening-Ports.png) |
+| ACT-003 | Firewall Security Assessment | Review Ubuntu nftables rules, traffic policies and NAT configuration. | Planned | Pending |
+| ACT-004 | SSH Security Assessment | Review SSH service configuration and remote access security. | Planned | Pending |
+| ACT-005 | NGINX Security Assessment | Review web server configuration and HTTPS settings. | Planned | Pending |
 
-**Date:** 18 December 2026
+## Evidence Management
 
-**Category:** Project Management and Documentation
+Screenshots and supporting technical evidence are organised by activity ID under `11-Screenshots-and-Evidence/`.
 
-**Objective:**
-
-Establish a dedicated GitHub repository and documentation structure for the Cartiva cybersecurity and GRC assessment project.
-
-**Activities:**
-- Created a separate GitHub repository.
-- Created the local project directory.
-- Initialised the local Git repository.
-- Created the initial documentation files.
-
-**Files established:**
-- README.md
-- PROJECT_PLAN.md
-- PROJECT_LOG.md
-- .gitignore
-
-**Status:** In Progress – Documentation preparation and initial commit pending.
-
----
-
-## ACT-002 – Initial Ubuntu Network Service Enumeration
-
-**Date:** 18 December 2026
-
-**Category:** Server Security Assessment
-
-**Objective:**
-
-Identify network services listening on the Cartiva Ubuntu server.
-
-**Command executed:**
-
-```bash
-sudo ss -tulpen
-```
-
-**Observations:**
-
-- SSH was listening on TCP port 22 on all IPv4 and IPv6 interfaces.
-- NGINX was listening on TCP ports 80 and 443.
-- Node.js port 3000 was not listening because the application had been manually stopped.
-- systemd-resolved was listening on localhost port 53.
-- systemd-networkd was using UDP port 68 on the NAT interface.
-
-**Initial security considerations:**
-
-- Review SSH network exposure.
-- Examine firewall restrictions.
-- Confirm that NGINX exposure matches the intended network architecture.
-- Ensure the Node.js application remains restricted to localhost when running.
-
-**Assessment limitation:**
-Listening services alone do not establish whether a service is externally accessible or vulnerable. Firewall and network connectivity assessments are required.
-
-**Status:** Initial enumeration completed.
----
-
-# Upcoming Activities
-
-
-- Firewall security assessment.
-- SSH configuration review.
-- Node.js service configuration.
-- Ubuntu server hardening.
-
-Further entries will be added as the project progresses.- OWASP Juice Shop deployment.
-- NGINX security assessment.
-The following activities are planned but have not yet been completed:
-
-
+All evidence is collected from the simulated lab environment.
