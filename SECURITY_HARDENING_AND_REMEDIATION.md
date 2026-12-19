@@ -253,14 +253,20 @@ The SSH hardening activity achieved the following:
 
 These mappings indicate relevant security control areas; they do not represent formal compliance certification.
 
-6. Evidence
+## 6. Evidence
 
-Screenshot: SSH Hardening Configuration
+**ACT-012 – SSH Security Hardening**
 
-The screenshot shows the implemented settings in 00-cartiva-hardening.conf.
+| Evidence ID | Description | Evidence |
+|---|---|---|
+| EVD-012-01 | Implemented SSH hardening configuration | [View SSH Hardening Configuration](11-Screenshots-and-Evidence/ACT-012-SSH-Security-Hardening/ssh-hardening-configuration.png) |
 
-All other evidence, including effective configuration, syntax validation, service status and successful SSH authentication, is documented through commands and outputs in this report.
+The screenshot shows the contents of `/etc/ssh/sshd_config.d/00-cartiva-hardening.conf`.
 
-Activity Status: Completed.
+All other verification evidence, including effective SSH settings, configuration syntax validation, service status and successful public-key authentication, is documented through commands and actual outputs in this report.
+
+**Activity Status:** Completed.
+
+
 
 **Activity Status:** Completed.
